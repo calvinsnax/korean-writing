@@ -1,0 +1,12 @@
+{
+  "name": "korean-writing",
+  "owner": { "name": "calvinsnax", "url": "https://github.com/calvinsnax" },
+  "description": "Single plugin marketplace for korean-writing",
+  "plugins": [
+    {
+      "name": "korean-writing",
+      "source": "./",
+      "description": "사용자가 읽는 한국어 문구를 업계가 쓰는 말과 프로젝트 용어집에 맞춰 쓰게 하는 스킬 플러그인."
+    }
+  ]
+}

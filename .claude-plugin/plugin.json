@@ -1,0 +1,17 @@
+{
+  "name": "korean-writing",
+  "description": "사용자가 읽는 한국어 문구를 업계가 쓰는 말과 프로젝트 용어집에 맞춰 쓰게 하는 스킬 플러그인.",
+  "version": "0.1.0",
+  "author": {
+    "name": "calvinsnax"
+  },
+  "license": "MIT",
+  "keywords": [
+    "korean",
+    "writing",
+    "ux-writing",
+    "i18n",
+    "glossary"
+  ],
+  "homepage": "https://github.com/calvinsnax/korean-writing"
+}
